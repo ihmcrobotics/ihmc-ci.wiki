@@ -25,7 +25,7 @@
         - Easy to use "/rosie bamboo publish-specs" command anyone can run from anywhere
 - [user] Not having the ability to run special needs tests without major infrastructure work
     - Hack in place for allocation tests
-        - Because these need special JVM arguments that make everything VERY slow, we must run them separately
+        - Because these need special JVM arguments that make everything VERY slow, we must run them separately **Can we go to the simplest solution here, like adding an ALLOCATION plan in addition to FAST and SLOW?**
         - Currently, we hijack the SLOW plan for this
         - Solution: String based dynamic categories defined in bamboo.yml
             - Setup a named categories to specify:
