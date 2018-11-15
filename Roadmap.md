@@ -33,7 +33,7 @@
                 - Memory requirements (-Xmx4g, etc.)
                 - Scheduling (for nightly/slow, run plan every 6 hours, not by commit)
                 - Minion requirements (CPU, GPU, etc) for Video and Gui categories
-- [user] Can't run Video or GUI tests properly
+- [user] Can't run Video or GUI tests properly *So we used to be able to run these guys with our current hardware setup, do you know what has changed?*
     - Encroaches upon the "minion" space rather than CI
     - Solution: Create better setup and configuration procedures/automation for dynamically setting up minions
     - Solution: Research current problems with memory, GPU for running Video and GUI tests
