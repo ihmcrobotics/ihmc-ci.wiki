@@ -4,11 +4,11 @@
 
 - [developer] The system is too hard to maintain
     - CI annotations (i.e. IntegrationsCategory.SLOW) are statically coded
-        - Solution: Use string linking, (i.e. "slow")
-    - Test suite runner is complicated, custom JUnit 4 runner
-    - Test plan modeling code to create load balanced jobs is complicated
-    - JUnit 4 has limited functionality
-        - It cannot run tests by category, custom test suite runner needed for that
+        - Solution: Use string linking, (i.e. "slow") **At the end, how is that different? You still have to declare "static" strings to define the plans somewhere, right?**
+    - Test suite runner is complicated, custom JUnit 4 runner **I assume you mean over-complicated. Can you add in several simple points what makes the test suite runner over-complicated?**
+    - Test plan modeling code to create load balanced jobs is complicated **Same as the previous point. I suppose you might be questioning the approach used here: *having a dynamic number of jobs that each have a fixed max duration* vs *having a fixed number of jobs with distributed load resulting a dynamic job duration* or is it something totally different here?**
+    - JUnit 4 has limited functionality **I think in general, we're ok saying that we should upgrade to JUnit 5. As usual I'd argue that we first want to make the transition with a minimum number of changes, then couple months after JUnit 5 transition is done, consider benefiting from some of the new features it brings in.**
+        - It cannot run tests by category, custom test suite runner needed for that **At the end here, I just feel like to highlight a feature of JUnit 5 rather than pointing a JUnit 4 limitation that has been an issue**
         - Solution: Switch to JUnit 5 which has built-in tag include/exclude
 - [user] Not knowing if all tests are being run
     - Parser to detect tests is frail, builds incomplete model, this causes tests to be lost/forgotten
